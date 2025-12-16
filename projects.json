@@ -1,0 +1,26 @@
+{
+    "Waterfall Model": {
+        "description": "A sequential design process, often used in software development processes, where progress flows downwards through phases. It's suitable for projects with clear requirements and low risk of changes.",
+        "image": "images/waterfall.png"
+    },
+    "Agile Model": {
+        "description": "An iterative and incremental process promoting flexibility and collaboration. It suits dynamic projects with evolving requirements and high customer involvement.",
+        "image": "images/agile.png"
+    },
+    "Scrum Model": {
+        "description": "A framework implementing Agile principles, focusing on iterative development and continuous feedback. It's best for projects needing quick releases and high adaptability.",
+        "image": "images/scrum.png"
+    },
+    "XP Model": {
+        "description": "Extreme Programming (XP) emphasizes frequent releases, close customer collaboration, and continuous improvement. Ideal for projects with uncertain or rapidly changing requirements.",
+        "image": "images/xp.png"
+    },
+    "Spiral Model": {
+        "description": "A risk-driven model combining iterative development with the systematic phases of the Waterfall model. Best for large, high-risk projects with evolving requirements.",
+        "image": "images/spiral.png"
+    },
+    "Incremental Model": {
+        "description": "Software is built and delivered in small functional pieces. It allows partial implementation and gradual refinement, suitable for scalable projects.",
+        "image": "images/incremental.png"
+    }
+}

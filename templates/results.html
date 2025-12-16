@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="mb-4">Recommendation Result</h2>
+
+<div class="card p-4 shadow-sm">
+    <h4>Recommended Process Model</h4>
+    <h2 class="text-primary fw-bold">{{ process_model }}</h2>
+
+    <p class="mt-3">{{ model_info.description }}</p>
+
+    <img src="{{ model_info.image }}" class="img-fluid mt-3" alt="{{ process_model }}">
+</div>
+
+<div class="mt-5">
+    <h4>Model Comparison</h4>
+    <canvas id="resultChart"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const scores = {{ process_model_scores | tojson }};
+new Chart(document.getElementById('resultChart'), {
+    type: 'bar',
+    data: {
+        labels: Object.keys(scores),
+        datasets: [{
+            label: 'Score',
+            data: Object.values(scores),
+            borderWidth: 1
+        }]
+    },
+    options: {
+        scales: { y: { beginAtZero: true } }
+    }
+});
+</script>
+{% endblock %}

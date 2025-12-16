@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="mb-4">Select Project Parameters</h2>
+
+<form action="{{ url_for('parameters_page') }}" method="POST">
+    <div class="row g-3">
+
+        {% for label, name, options in [
+        ('Project Size','size',['moderate','large','complex']),
+        ('Risk Level','risk',['low','moderate','high']),
+        ('Budget','budget',['client','developers']),
+        ('Requirement Stability','stability',['stable','evolving']),
+        ('Client Involvement','client_involvement',['approachable','not_approachable']),
+        ('Time Complexity','time_complexity',['short','medium','long'])
+        ] %}
+
+        <div class="col-md-6">
+            <label class="form-label">{{ label }}</label>
+            <select class="form-select" name="{{ name }}" required>
+                {% for option in options %}
+                <option value="{{ option }}">{{ option.replace('_',' ').title() }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        {% endfor %}
+    </div>
+
+    <button class="btn btn-primary mt-4">Submit</button>
+</form>
+{% endblock %}

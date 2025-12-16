@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="about-page">
+
+    <h2 class="mb-4">About SmartSelect</h2>
+
+    <p>
+        SmartSelect is a smart decision-support web application designed to help
+        students, developers, and project managers choose the most suitable
+        software process model for their projects.
+    </p>
+
+    <p>
+        Selecting the right software process model is a critical step in software
+        engineering. A wrong choice can lead to increased cost, delayed delivery,
+        and poor software quality.
+    </p>
+
+    <p>
+        SmartSelect simplifies this decision by analyzing key project parameters
+        such as project size, risk level, budget constraints, requirement stability,
+        client involvement, and time complexity.
+    </p>
+
+    <img src="{{ url_for('static', filename='images/about1.png') }}"
+         alt="Process Model Selection"
+         class="about-img my-4">
+
+    <p>
+        Based on the provided inputs, SmartSelect applies a weighted scoring
+        mechanism to evaluate different software development models including
+        Waterfall, Agile, Scrum, XP, Spiral, and Incremental models.
+    </p>
+
+    <p>
+        The system then recommends the most appropriate process model along with
+        a clear explanation, visual charts, and model diagrams to help users
+        understand the reasoning behind the recommendation.
+    </p>
+
+    <img src="{{ url_for('static', filename='images/about2.png') }}"
+         alt="Software Development Models"
+         class="about-img my-4">
+
+    <p>
+        SmartSelect is especially useful for academic learning, project planning,
+        and training purposes. It helps users understand how different project
+        conditions influence the choice of development methodology.
+    </p>
+
+    <p>
+        The application is built using modern web technologies including Python
+        Flask for the backend, HTML and Jinja templates for dynamic pages, and
+        Chart.js for interactive visualizations.
+    </p>
+
+    <p>
+        A clean Glassmorphism-based user interface ensures a modern, intuitive,
+        and visually appealing user experience across all devices.
+    </p>
+
+    <img src="{{ url_for('static', filename='images/about3.png') }}"
+         alt="SmartSelect Workflow"
+         class="about-img my-4">
+
+    <p>
+        SmartSelect aims to bridge the gap between theoretical knowledge and
+        practical application of software engineering concepts, making it an
+        ideal tool for students, educators, and professionals.
+    </p>
+
+    <p class="fw-bold mt-3">
+        Our goal is simple: make software process model selection easy,
+        accurate, and understandable.
+    </p>
+
+</div>
+
+{% endblock %}

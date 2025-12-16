@@ -1,0 +1,199 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(45deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    padding-top: 50px;
+    margin: 0;
+}
+header {
+    text-align: center;
+}
+
+.site-title {
+    font-size: 2.5em;
+    font-weight: 600;
+    margin-top: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.logo {
+    max-width: 120px;  /* Adjust the logo size */
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    padding: 60px 20px;  /* Increased padding for more height */
+    background-color: #f8f9fa; /* Lighter background for better contrast */
+    color: #333; /* Darker text color for better readability */
+    border-radius: 10px;
+    margin: 30px auto;
+    max-width: 1200px; /* Larger width for a more rectangular shape */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.intro h1 {
+    font-size: 3rem; /* Larger font for the heading */
+    color: #007bff; /* Blue color for the heading */
+    margin-bottom: 20px;
+}
+
+.intro h2 {
+    font-size: 1.5rem; /* Adjusted font size for subheading */
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.intro p {
+    font-size: 1rem; /* Adjusted font size for paragraph */
+    color: #e5d9d9; /* Lighter text for better readability */
+    line-height: 1.5; /* Improved line spacing for better readability */
+}
+
+.intro a.btn-primary {
+    background-color: #007bff; /* Blue button color */
+    border-color: #007bff;
+}
+
+/* Header & Footer */
+header, footer {
+    background-color: #343a40;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    background-color:black;
+    font-size: 0.8rem;
+    text-align: center;
+    color:white;
+    padding: 10px;
+}
+
+/* Navigation Links */
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h2 {
+    color: #fff; /* Adjusted to stand out more */
+}
+
+/* Container */
+.container {
+    padding: 20px;
+    max-width: 600px;
+    margin: 30px auto;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+}
+
+/* Form Styling */
+form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.parameter-section {
+    margin-bottom: 20px;
+}
+
+.parameter-section label {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.parameter-section select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Submit Button */
+.submit-container input[type="submit"], button {
+    background-color: #2575fc;
+    color: white;
+    padding: 12px 25px;
+    text-align: center;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-container input[type="submit"]:hover, button:hover {
+    background-color: #6a11cb; /* Slightly more contrast */
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Chart Styling */
+#resultChart {
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.1); /* Subtle background for chart */
+    border-radius: 10px;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+    header {
+        font-size: 18px;
+    }
+    
+    form {
+        padding: 20px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    #resultChart {
+        height: 300px;
+    }
+}
+
+/* Logo Styling */
+.logo {
+    height: 80px;
+    margin-right: 15px;
+    vertical-align: middle;
+}
+.btn:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}

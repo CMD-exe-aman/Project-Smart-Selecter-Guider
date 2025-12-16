@@ -1,0 +1,172 @@
+/* ===============================
+   GLOBAL BACKGROUND
+================================ */
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #1f2933; /* DARK TEXT */
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+    background: rgba(255, 255, 255, 0.25) !important;
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.navbar-brand,
+.nav-link {
+    color: #111 !important;
+    font-weight: 600;
+}
+
+/* ===============================
+   GLASS CONTAINER
+================================ */
+.container {
+    max-width: 1000px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(18px);
+    border-radius: 22px;
+    padding: 45px;
+    margin-top: 60px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+h1, h2, h3 {
+    color: #111;
+    font-weight: 600;
+}
+
+.lead {
+    color: #444;
+}
+
+/* ===============================
+   FORM LABELS
+================================ */
+.form-label,
+label {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* ===============================
+   INPUTS & SELECTS
+================================ */
+.form-control,
+.form-select {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    color: #111;
+    padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    outline: none;
+    border-color: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+}
+
+/* ===============================
+   BUTTON
+================================ */
+.btn-primary {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    border: none;
+    padding: 12px 35px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ===============================
+   ALERTS
+================================ */
+.alert {
+    background: #dcfce7;
+    color: #166534;
+    border-radius: 12px;
+    border: 1px solid #86efac;
+}
+
+/* ===============================
+   RESULTS CARD
+================================ */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 25px;
+}
+
+/* ===============================
+   IMAGES & CHART
+================================ */
+img {
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+canvas {
+    margin-top: 25px;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+    background: rgba(0, 0, 0, 0.25);
+    color: #eee;
+}
+
+/* ===============================
+   MOBILE FIX
+================================ */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+    }
+}
+
+
+/* ===============================
+   MAIN PAGE LOGO
+================================ */
+.main-logo {
+    width: 180px;
+    max-width: 90%;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(6px);
+}
+
+
+/* ===============================
+   ABOUT PAGE STYLES
+================================ */
+.about-page {
+    line-height: 1.8;
+}
+
+.about-img {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
